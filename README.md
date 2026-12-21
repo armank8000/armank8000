@@ -19,10 +19,10 @@
 - 🔐 Cybersecurity Analyst specializing in **VAPT, Red Teaming & Offensive Security**
 - 🏆 **Top 1% globally on TryHackMe** (Top 1200 in India out of 3M+ users)
 - 🥈 **Ranked 2nd** in CTF at GGSIPU | **Top 20 of 6000+** teams at Code Veda Hackathon
-- 🎯 Certified **Junior Penetration Tester** (TryHackMe) | CEH Professional (Udemy)
+- 🎯 Certified **Junior Penetration Tester** (TryHackMe) | CERTIFIED LLM SECURITY EXPERT (RED TEAM LEADERS)
 - 🌱 Currently exploring **AI Red Teaming**, **LLM Security** & **Adversarial ML**
-- 🛡️ Intern @ **Redynox** — identified 15+ critical vulnerabilities across live production targets
-- 📚 B.Tech CST @ Dr. Akhilesh Das Gupta Institute (GGSIPU) — Expected 2028 | CGPA: 8.4/10
+- 🛡️ Intern @ **Safe Security** — Created 200+ labs based on CVE's
+- 📚 B.Tech CST @ Dr. Akhilesh Das Gupta Institute (GGSIPU) — Expected 2028 | SGPA: 8.7/10
 
 ---
 
